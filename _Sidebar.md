@@ -1,6 +1,6 @@
-* `vwr` namespace
+* [_vwr_ namespace](https://github.com/veritaware/Veritaware.Toolkits.CWEL/wiki/vwr-namespace)
     * EventArgs
-    * Event
+    * [Event](https://github.com/veritaware/Veritaware.Toolkits.CWEL/wiki/Event)
     * IGetHashCode
     * IToString
     * Object
@@ -18,5 +18,5 @@
         * UInt32
         * UInt64
     * vector
-* `vwr::System` namespace
+* _vwr::System_ namespace
     * Command::Execute
