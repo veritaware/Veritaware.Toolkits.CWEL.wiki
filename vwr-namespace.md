@@ -15,3 +15,10 @@ Serves as the base namespace for the toolkit. Contains fundamental classes and b
 | - | - |
 | IGetHashCode | Provides function for generating hash codes. |
 | IToString | Provides function to represent given instance as a string. |
+
+
+## Extensions
+
+| Extension | Description |
+| - | - |
+| vector| Extends `std::vector`. |
